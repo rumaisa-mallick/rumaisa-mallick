@@ -1,8 +1,8 @@
 <div align="center">
 
-# Hey, I'm Rumaisa! 👋✨
+# Hey, I'm Rumaisa! 
 
-### I build playful things for the web and beyond 🎮
+### I build playful things for the web and beyond ( I hope u like my games :3)
 
 Frontend / full-stack engineer who loves making games, prototypes, and interfaces that feel alive.
 
@@ -12,14 +12,14 @@ Frontend / full-stack engineer who loves making games, prototypes, and interface
 
 ---
 
-## 🌈 A little about me
+##  A little about me
 
 - 🕹️ I love making games and experimenting with game systems.
 - 🎨 I enjoy turning ideas into friendly, thoughtful interfaces.
 - 🧪 Prototypes, playful interactions, and learning by building are my kind of fun.
 - 🛠️ Lately, I’ve been exploring **TypeScript, JavaScript, CSS, C++, HTML, C, Java, and CMake**.
 
-## 🚀 Things I've built
+##  Things I've built
 
 A few projects from my corner of GitHub:
 
