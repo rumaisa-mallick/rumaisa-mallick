@@ -1,45 +1,33 @@
-<div align="center">
+<p>
+  <a href="https://github.com/rumaisa-mallick">
+    <picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-hero?username=rumaisa-mallick&amp;skin=blueprint-cad&amp;avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F239514630%3Fu%3D5228768740bb27cde1f579f862e98200aacd3d7b%26v%3D4&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-hero?username=rumaisa-mallick&amp;skin=blueprint-cad&amp;avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F239514630%3Fu%3D5228768740bb27cde1f579f862e98200aacd3d7b%26v%3D4&amp;mode=light" alt="rumaisa-mallick — Architectural Blueprint CAD" width="100%"></picture>
+  </a>
+</p>
 
-# Hey, I'm Rumaisa! 
+<p>
+  <a href="https://github.com/rumaisa-mallick"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-link?username=rumaisa-mallick&amp;skin=blueprint-cad&amp;k=github&amp;i=0&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-link?username=rumaisa-mallick&amp;skin=blueprint-cad&amp;k=github&amp;i=0&amp;mode=light" alt="@rumaisa-mallick" height="32"></picture></a>
+  <a href="https://github.com/rumaisa-mallick/City-Building-Game"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-link?username=rumaisa-mallick&amp;skin=blueprint-cad&amp;k=flagship&amp;i=1&amp;r=City-Building-Game&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-link?username=rumaisa-mallick&amp;skin=blueprint-cad&amp;k=flagship&amp;i=1&amp;r=City-Building-Game&amp;mode=light" alt="City-Building-Game" height="32"></picture></a>
+  <a href="https://github.com/rumaisa-mallick?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-link?username=rumaisa-mallick&amp;skin=blueprint-cad&amp;k=repos&amp;i=2&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-link?username=rumaisa-mallick&amp;skin=blueprint-cad&amp;k=repos&amp;i=2&amp;mode=light" alt="Repositories" height="32"></picture></a>
+</p>
 
-### I build playful things for the web and beyond ( I hope u like my games :3)
+<p>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-head?username=rumaisa-mallick&amp;skin=blueprint-cad&amp;n=1&amp;c=4&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-head?username=rumaisa-mallick&amp;skin=blueprint-cad&amp;n=1&amp;c=4&amp;mode=light" alt="Selected Repositories" width="100%"></picture>
+</p>
 
-Frontend / full-stack engineer who loves making games, prototypes, and interfaces that feel alive.
+<p>
+  <a href="https://github.com/rumaisa-mallick/City-Building-Game"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-card?username=rumaisa-mallick&amp;skin=blueprint-cad&amp;i=0&amp;r=City-Building-Game&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-card?username=rumaisa-mallick&amp;skin=blueprint-cad&amp;i=0&amp;r=City-Building-Game&amp;mode=light" alt="City-Building-Game" width="49%"></picture></a>&nbsp;<a href="https://github.com/rumaisa-mallick/Karachi-infrastructure-Plan-"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-card?username=rumaisa-mallick&amp;skin=blueprint-cad&amp;i=1&amp;r=Karachi-infrastructure-Plan-&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-card?username=rumaisa-mallick&amp;skin=blueprint-cad&amp;i=1&amp;r=Karachi-infrastructure-Plan-&amp;mode=light" alt="Karachi-infrastructure-Plan-" width="49%"></picture></a>
+</p>
 
-[Explore my projects](#-things-ive-built) · [Say hi on GitHub](https://github.com/rumaisa-mallick)
+<p>
+  <a href="https://github.com/rumaisa-mallick/Mind-Mate---Student-support-"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-card?username=rumaisa-mallick&amp;skin=blueprint-cad&amp;i=2&amp;r=Mind-Mate---Student-support-&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-card?username=rumaisa-mallick&amp;skin=blueprint-cad&amp;i=2&amp;r=Mind-Mate---Student-support-&amp;mode=light" alt="Mind-Mate---Student-support-" width="49%"></picture></a>&nbsp;<a href="https://github.com/rumaisa-mallick/Digital-Evolution"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-card?username=rumaisa-mallick&amp;skin=blueprint-cad&amp;i=3&amp;r=Digital-Evolution&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-card?username=rumaisa-mallick&amp;skin=blueprint-cad&amp;i=3&amp;r=Digital-Evolution&amp;mode=light" alt="Digital-Evolution" width="49%"></picture></a>
+</p>
 
-</div>
+<p>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-head?username=rumaisa-mallick&amp;skin=blueprint-cad&amp;n=2&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-head?username=rumaisa-mallick&amp;skin=blueprint-cad&amp;n=2&amp;mode=light" alt="Contribution Activity" width="100%"></picture>
+</p>
 
----
+<p>
+  <a href="https://github.com/rumaisa-mallick"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-activity?username=rumaisa-mallick&amp;skin=blueprint-cad&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-activity?username=rumaisa-mallick&amp;skin=blueprint-cad&amp;mode=light" alt="rumaisa-mallick's contribution space shooter" width="100%"></picture></a>
+</p>
 
-##  A little about me
-
-- 🕹️ I love making games and experimenting with game systems.
-- 🎨 I enjoy turning ideas into friendly, thoughtful interfaces.
-- 🧪 Prototypes, playful interactions, and learning by building are my kind of fun.
-- 🛠️ Lately, I’ve been exploring **TypeScript, JavaScript, CSS, C++, HTML, C, Java, and CMake**.
-
-##  Things I've built
-
-A few projects from my corner of GitHub:
-
-| Project | What's inside |
-| --- | --- |
-| [🏙️ City-Building-Game](https://github.com/rumaisa-mallick/City-Building-Game) | A game project inspired by building and shaping a city. |
-| [🧬 Digital-Evolution](https://github.com/rumaisa-mallick/Digital-Evolution) | An experiment in digital life and evolution. |
-| [💛 Mind-Mate](https://github.com/rumaisa-mallick/Mind-Mate---Student-support-) | A student support project. |
-| [🎮 Myengine-3D-game](https://github.com/rumaisa-mallick/Myengine-3D-game-) | A 3D game and engine-adjacent project. |
-
-## 💡 What I’m into
-
-**Game systems · UI & frontend craft · creative coding · useful tools · trying weird ideas**
-
----
-
-<div align="center">
-
-### Thanks for stopping by! 🌟
-
-Have a fun idea? Let's make something cool.
-
-</div>
+<sub>Architectural Blueprint CAD skin · made with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=rumaisa-mallick">GitSkins</a></sub>
